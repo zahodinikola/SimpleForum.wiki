@@ -20,7 +20,7 @@
 
 4) Landing page based on design using hardcoded data.
 
-=======================================================================
+========================================================================
 5) Wire login and landing pages to real back-end (Oleg to provide back-end).
 
 6) Sign-up page (create user page).
